@@ -1,23 +1,68 @@
-MyProfileApp
+# MyProfileApp
 
-This is a simple React Native app created using Expo.
+This is an interactive React Native app created using Expo for a Mobile App Development assignment.
 
-It shows a fictional profile for a mobile developer named Maya Thompson. The profile is not a real person and is used only for a school assignment.
+The app displays a fictional social profile for a user named Sarah Chen. This profile is not a real person and is used only for educational purposes.
+
+## Features
 
 The app includes:
+
 - A profile header with image, name, and bio
-- An info section with email, location, phone, and job title
-- A skills list using FlatList
-- Two buttons (Message and Follow) that do not perform actions
-- A footer with a simple message
+- Editable profile details using TextInput
+- A Like button that toggles liked/unliked state and updates the like count
+- A Follow button that toggles follow/following state and updates the follower count
+- An Interests section using FlatList where users can select or deselect interests
+- A Stats section showing derived data such as:
+  - Number of selected interests
+  - Current follower count
+  - Current like count
+- A footer message
 
-How to run the app:
-1. Run npm install
-2. Run npx expo start
-3. Press "a" to open Android emulator or scan QR code with Expo Go
+## State Management
 
-Notes:
+This app uses React's useState hook for state management.
+
+State includes:
+
+- User profile information
+- Like/unlike state and like count
+- Follow/unfollow state and follower count
+- Editing mode for profile updates
+- Selected/deselected interests
+
+## Data Flow
+
+The app manages state inside the main App.js component.
+
+User interactions update the UI instantly by changing state.
+
+Examples include:
+
+- Pressing Like updates the heart icon and count
+- Pressing Follow updates the text and follower count
+- Editing profile updates displayed user information
+- Selecting interests updates the stats section
+
+## How to Run the App
+
+1. Run:
+
+npm install
+
+2. Start Expo:
+
+npx expo start
+
+3. Press:
+
+- a to open Android emulator
+- w to open web browser
+- or scan the QR code using Expo Go
+
+## Notes
+
 - No backend or APIs are used
-- No state management is used
-- All data is static and written inside the app
-- The profile image is a placeholder image from a free website
+- Data is stored in local component state only
+- The profile image is loaded from an online placeholder/avatar service
+- This app was built for learning React Native state management and props
