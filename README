@@ -1,0 +1,23 @@
+MyProfileApp
+
+This is a simple React Native app created using Expo.
+
+It shows a fictional profile for a mobile developer named Maya Thompson. The profile is not a real person and is used only for a school assignment.
+
+The app includes:
+- A profile header with image, name, and bio
+- An info section with email, location, phone, and job title
+- A skills list using FlatList
+- Two buttons (Message and Follow) that do not perform actions
+- A footer with a simple message
+
+How to run the app:
+1. Run npm install
+2. Run npx expo start
+3. Press "a" to open Android emulator or scan QR code with Expo Go
+
+Notes:
+- No backend or APIs are used
+- No state management is used
+- All data is static and written inside the app
+- The profile image is a placeholder image from a free website
